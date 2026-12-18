@@ -92,7 +92,7 @@ SDK名称：友盟移动统计SDK
 
 运营方：友盟同欣（北京）科技有限公司
 
-收集个人信息类型：设备信息（Android ID/IDFA/IDFV/OAID/OpenUDID/GUID）、 网络信息、位置信息（可选）、应用列表（可选）
+收集个人信息类型：设备信息（Android ID/IDFA/IDFV/OAID/OpenUDID/GUID/GAID）、 网络信息、位置信息（可选）、应用列表（可选）
 
 隐私权政策链接：https://www.umeng.com/page/policy
 
@@ -104,7 +104,7 @@ SDK名称：友盟应用性能监控SDK
 
 运营方：友盟同欣（北京）科技有限公司
 
-收集个人信息类型：设备信息（Android ID/IDFA/IDFV/OAID/OpenUDID/GUID）、网络信息、当前应用进程、位置信息（可选）
+收集个人信息类型：设备信息（Android ID/IDFA/IDFV/OAID/OpenUDID/GUID/GAID）、网络信息、当前应用进程、位置信息（可选）
 
 隐私权政策链接：https://www.umeng.com/page/policy
 
@@ -116,7 +116,7 @@ SDK名称：友盟分享SDK
 
 运营方：友盟同欣（北京）科技有限公司
 
-收集个人信息类型：设备信息（Android ID/IDFA/IDFV/OAID/OpenUDID/GUID）、网络信息、应用列表（可选）
+收集个人信息类型：设备信息（Android ID/IDFA/IDFV/OAID/OpenUDID/GUID/GAID）、网络信息、应用列表（可选）
 
 隐私权政策链接：https://www.umeng.com/page/policy
 
